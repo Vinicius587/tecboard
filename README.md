@@ -15,4 +15,4 @@ meu principal objetivo é aplicar lógica de JavaScript pura para conectar layou
 * **Controle de Versão:** Git, GitHub
 
 ---
-📬 Conecte-se comigo: [Seu LinkedIn aqui] | [Seu Novo E-mail de Dev aqui]
+📬 Conecte-se comigo: 
